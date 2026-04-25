@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <title>CRUD PERSONA</title>
 
-<!-- BOOTSTRAP 4 (NO CAMBIAR) -->
+<!-- BOOTSTRAP 4 -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
 <!-- ICONOS -->
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
 
-<!-- JQUERY (IMPORTANTE) -->
+<!-- JQUERY -->
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
 
@@ -32,18 +32,7 @@
 
   <!-- CONTENIDO -->
   <div style="margin-left:220px; width:100%;">
-
-    <!-- TOPBAR -->
-    <div class="bg-white border-bottom p-3 d-flex justify-content-between align-items-center">
-      <h6 class="m-0">
-        <span class="text-muted">Crud /</span> Personas
-      </h6>
-
-      <button class="btn btn-success" onclick="$('#nombre').focus()">
-        + Nuevo
-      </button>
-    </div>
-
+    
     <div class="p-4">
 
       <!-- FORMULARIO -->
@@ -131,7 +120,7 @@
 
       <div class="col-12 text-right">
         <small class="text-muted">© 2026 Todos los derechos reservados</small><br>
-        <small class="text-muted">Desarrollado por Juan Pablo Huanca Flores</small>
+        <small class="text-muted">Desarrollado por Juan Pablo Huanca Flores - V1</small>
       </div>
 
     </div>
