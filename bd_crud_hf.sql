@@ -19,26 +19,28 @@
 CREATE DATABASE IF NOT EXISTS `crud_hf` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
 USE `crud_hf`;
 
--- Volcando estructura para tabla crud_hf.persona
-CREATE TABLE IF NOT EXISTS `persona` (
+-- Volcando estructura para tabla crud_hf.producto
+CREATE TABLE IF NOT EXISTS `producto` (
   `id` int NOT NULL AUTO_INCREMENT,
-  `nombre` varchar(100) NOT NULL,
-  `edad` int NOT NULL,
-  `telefono` varchar(15) DEFAULT NULL,
-  `correo` varchar(100) DEFAULT NULL,
-  `estado` tinyint(1) DEFAULT '1',
+  `nombre` varchar(50) DEFAULT NULL,
+  `descripcion` varchar(255) DEFAULT NULL,
+  `precio` decimal(10,2) DEFAULT NULL,
+  `categoria` varchar(50) DEFAULT NULL,
+  `stock` int DEFAULT NULL,
+  `estado` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
--- Volcando datos para la tabla crud_hf.persona: ~7 rows (aproximadamente)
-INSERT INTO `persona` (`id`, `nombre`, `edad`, `telefono`, `correo`, `estado`) VALUES
-	(1, 'Juan ', 25, '991964458', 'hf@gmial.com', 1),
-	(2, 'Simun', 12, '963214587', 'simun@gmail.com', 1),
-	(3, 'Cesar Ajax', 48, '963258666', 'ajax@gmai.com', 0),
-	(4, 'Jose', 26, '963296587', 'jose@gmail.com', 0),
-	(5, 'Pedro', 25, '963254125', 'pedro@gmail.com', 0),
-	(6, 'David Ghost', 25, '999999999', 'd96@gmail.com', 1),
-	(7, 'Dog', 85, '966666666', 'j@gmail.com', 1);
+-- Volcando datos para la tabla crud_hf.producto: ~8 rows (aproximadamente)
+INSERT INTO `producto` (`id`, `nombre`, `descripcion`, `precio`, `categoria`, `stock`, `estado`) VALUES
+	(1, 'Laptop', 'Laptop HP Core i7', 3500.00, 'Tecnologia', 10, 1),
+	(2, 'Mouse', 'Mouse inalámbrico', 50.00, 'Tecnologia', 100, 0),
+	(3, 'Teclado', 'Teclado mecánico RGB', 120.00, 'Tecnologia', 50, 1),
+	(4, 'Silla', 'Silla ergonómica oficina', 300.00, 'Muebles', 20, 1),
+	(5, 'Mesa', 'Mesa de madera', 500.00, 'Muebles', 15, 1),
+	(6, 'USB', 'Memoria USB 32GB', 25.00, 'Accesorios', 200, 1),
+	(7, 'Monitor', 'Monitor 24 pulgadas', 800.00, 'Tecnologia', 25, 1),
+	(8, 'Laptop Gamer', 'Laptop Loq core 9 ultra core', 4500.00, 'Tecnologia', 15, 0);
 
 /*!40103 SET TIME_ZONE=IFNULL(@OLD_TIME_ZONE, 'system') */;
 /*!40101 SET SQL_MODE=IFNULL(@OLD_SQL_MODE, '') */;
